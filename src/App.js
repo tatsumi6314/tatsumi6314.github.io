@@ -23,7 +23,8 @@ const App = () => (
       </div>
       <SocialLinks links={socialLinks} stagger={projectCategories.length + 1} />
     </main>
-    <footer className="footer">
+    {/* 年はビルド時にHTMLへ書き込まれるため、閲覧時の年と違っても警告を出さずに置き換える */}
+    <footer className="footer" suppressHydrationWarning>
       © {new Date().getFullYear()} Tatsumi Oikawa
     </footer>
   </div>
